@@ -20,7 +20,7 @@
     "require-main-filename": "2.0.0",
     "timeout": "0.2.1",
     "timer": "1.0.1",
-    "underscore": "1.9.2"
+    "underscore": "1.13.8"
   },
   "devDependencies": {
     "typescript": "3.3.3"
